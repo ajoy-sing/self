@@ -2,5 +2,5 @@
 Welcome to my GitHub profile!
 ## 📸 Demo
 <p align="center">
-  <img alt="Daily Work" height="270px" src="https://i.imgur.com/uhZdH9C.gif" />
+  <img alt="Daily Work" height="220px" src="https://i.imgur.com/uhZdH9C.gif" />
 </p>
